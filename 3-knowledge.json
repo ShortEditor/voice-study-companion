@@ -1,0 +1,182 @@
+[
+  {
+    "id": "transformer",
+    "keywords": ["transformer", "ట్రాన్స్‌ఫార్మర్", "ट्रांसफॉर्मर"],
+    "quiz_question": {
+      "en": "What is a transformer?",
+      "te": "ట్రాన్స్‌ఫార్మర్ అంటే ఏమిటి?",
+      "hi": "ट्रांसफॉर्मर क्या है?"
+    },
+    "answer_keywords": ["voltage", "ac", "coil", "magnetic", "వోల్టేజ్", "वोल्टेज"],
+    "explanation": {
+      "en": "A transformer is an electrical device that changes AC voltage from one level to another using electromagnetic induction. It has two coils, a primary and a secondary, wound around an iron core. It steps voltage up for long-distance transmission and steps it down for safe use at home.",
+      "te": "ట్రాన్స్‌ఫార్మర్ అనేది ఎలక్ట్రోమాగ్నెటిక్ ఇండక్షన్ ద్వారా AC వోల్టేజ్‌ను ఒక స్థాయి నుండి మరో స్థాయికి మార్చే విద్యుత్ పరికరం. దీనిలో ప్రైమరీ మరియు సెకండరీ అనే రెండు కాయిల్స్ ఇనుము కోర్ చుట్టూ చుట్టబడి ఉంటాయి. దూర ప్రసారం కోసం వోల్టేజ్‌ను పెంచుతుంది, ఇంటి వాడుక కోసం తగ్గిస్తుంది.",
+      "hi": "ट्रांसफॉर्मर एक विद्युत उपकरण है जो विद्युत चुम्बकीय प्रेरण द्वारा AC वोल्टेज को एक स्तर से दूसरे स्तर पर बदलता है। इसमें लोहे के क्रोड पर लिपटी दो कुंडलियाँ होती हैं, प्राथमिक और द्वितीयक। यह लंबी दूरी के संचरण के लिए वोल्टेज बढ़ाता है और घर में सुरक्षित उपयोग के लिए घटाता है।"
+    }
+  },
+  {
+    "id": "ohms_law",
+    "keywords": ["ohm", "ohms law", "ohm's law", "ఓమ్", "ओम"],
+    "quiz_question": {
+      "en": "What is Ohm's law?",
+      "te": "ఓమ్ నియమం అంటే ఏమిటి?",
+      "hi": "ओम का नियम क्या है?"
+    },
+    "answer_keywords": ["voltage", "current", "resistance", "v=i", "వోల్టేజ్", "करंट", "धारा"],
+    "explanation": {
+      "en": "Ohm's law says the current through a conductor equals the voltage across it divided by its resistance: V equals I times R. If you raise the voltage, more current flows; if you raise the resistance, less current flows. It is the basic rule for analysing simple circuits.",
+      "te": "కండక్టర్ గుండా ప్రవహించే కరెంటు, దానిపై ఉన్న వోల్టేజ్‌ను రెసిస్టెన్స్‌తో భాగించినదానికి సమానం అని ఓమ్ నియమం చెబుతుంది: V = I x R. వోల్టేజ్ పెరిగితే కరెంటు పెరుగుతుంది; రెసిస్టెన్స్ పెరిగితే కరెంటు తగ్గుతుంది. సాధారణ సర్క్యూట్ల విశ్లేషణకు ఇది ప్రాథమిక నియమం.",
+      "hi": "ओम का नियम कहता है कि चालक से बहने वाली धारा उस पर लगे वोल्टेज को प्रतिरोध से विभाजित करने के बराबर होती है: V = I x R. वोल्टेज बढ़ाने पर अधिक धारा बहती है; प्रतिरोध बढ़ाने पर कम धारा बहती है। साधारण परिपथों के विश्लेषण का यह मूल नियम है।"
+    }
+  },
+  {
+    "id": "resistor",
+    "keywords": ["resistor", "resistance", "రెసిస్టర్", "रेज़िस्टर", "प्रतिरोधक"],
+    "quiz_question": {
+      "en": "What does a resistor do?",
+      "te": "రెసిస్టర్ ఏమి చేస్తుంది?",
+      "hi": "रेज़िस्टर क्या करता है?"
+    },
+    "answer_keywords": ["current", "limit", "oppose", "కరెంటు", "धारा"],
+    "explanation": {
+      "en": "A resistor is a small component that opposes the flow of electric current. It limits current to safe levels, divides voltage, and protects parts like LEDs. Its value is measured in ohms and shown by coloured bands on its body.",
+      "te": "రెసిస్టర్ అనేది విద్యుత్ ప్రవాహాన్ని వ్యతిరేకించే ఒక చిన్న భాగం. ఇది కరెంట్‌ను సురక్షిత స్థాయిల్లో ఉంచుతుంది, వోల్టేజ్‌ను విభజిస్తుంది, LED లాంటి భాగాలను రక్షిస్తుంది. దాని విలువ ఓమ్స్‌లో కొలుస్తారు, రంగు గీతలతో చూపిస్తారు.",
+      "hi": "रेज़िस्टर एक छोटा घटक है जो विद्युत धारा के प्रवाह का विरोध करता है। यह धारा को सुरक्षित स्तर पर सीमित करता है, वोल्टेज विभाजित करता है और LED जैसे पुर्ज़ों की रक्षा करता है। इसका मान ओम में मापा जाता है और रंगीन पट्टियों से दर्शाया जाता है।"
+    }
+  },
+  {
+    "id": "capacitor",
+    "keywords": ["capacitor", "కెపాసిటర్", "कैपेसिटर", "संधारित्र"],
+    "quiz_question": {
+      "en": "What is a capacitor?",
+      "te": "కెపాసిటర్ అంటే ఏమిటి?",
+      "hi": "कैपेसिटर क्या है?"
+    },
+    "answer_keywords": ["store", "charge", "energy", "నిల్వ", "स्टोर", "चार्ज"],
+    "explanation": {
+      "en": "A capacitor stores electrical energy as charge between two plates separated by an insulator. It charges and discharges quickly, so circuits use it to smooth voltage, filter signals, and give motors a starting push. Its capacity is measured in farads.",
+      "te": "కెపాసిటర్ ఒక ఇన్సులేటర్‌తో వేరు చేయబడిన రెండు ప్లేట్ల మధ్య ఛార్జ్ రూపంలో విద్యుత్ శక్తిని నిల్వ చేస్తుంది. ఇది త్వరగా ఛార్జ్ అవుతుంది, డిశ్చార్జ్ అవుతుంది; కాబట్టి వోల్టేజ్‌ను సాఫీగా ఉంచడానికి, సిగ్నల్స్ ఫిల్టర్ చేయడానికి దీన్ని వాడతారు. దాని సామర్థ్యాన్ని ఫ్యారడ్స్‌లో కొలుస్తారు.",
+      "hi": "कैपेसिटर एक इन्सुलेटर से अलग की गई दो प्लेटों के बीच आवेश के रूप में विद्युत ऊर्जा संग्रहीत करता है। यह जल्दी चार्ज और डिस्चार्ज होता है, इसलिए परिपथ इसे वोल्टेज सुचारू बनाने, सिग्नल फ़िल्टर करने और मोटर को प्रारंभिक धक्का देने में उपयोग करते हैं। इसकी क्षमता फैरड में मापी जाती है।"
+    }
+  },
+  {
+    "id": "ac_dc",
+    "keywords": ["ac", "dc", "alternating", "direct current", "ఏసీ", "డీసీ", "एसी", "डीसी"],
+    "quiz_question": {
+      "en": "What is the difference between AC and DC?",
+      "te": "AC మరియు DC మధ్య తేడా ఏమిటి?",
+      "hi": "AC और DC में क्या अंतर है?"
+    },
+    "answer_keywords": ["direction", "alternating", "battery", "దిశ", "दिशा"],
+    "explanation": {
+      "en": "In DC, direct current, charge flows in one fixed direction, like from a battery. In AC, alternating current, the direction reverses many times per second, which is what comes from wall sockets. AC is easy to transform to high voltages, so grids use it for transmission.",
+      "te": "DC అంటే దైహిక కరెంటు, ఛార్జ్ ఒకే స్థిర దిశలో ప్రవహిస్తుంది, ఉదాహరణకు బ్యాటరీ నుండి. AC అంటే ప్రత్యామ్నాయ కరెంటు, సెకనుకు చాలాసార్లు దిశ మారుతుంది, ఇది గోడ సాకెట్ల నుండి వస్తుంది. AC ను అధిక వోల్టేజ్‌లకు సులభంగా మార్చవచ్చు, కాబట్టి ప్రసారంలో దీన్ని వాడతారు.",
+      "hi": "DC अर्थात दिष्ट धारा में आवेश एक निश्चित दिशा में बहता है, जैसे बैटरी से। AC अर्थात प्रत्यावर्ती धारा में दिशा प्रति सेकंड कई बार बदलती है, जो घर के सॉकेट से आती है। AC को उच्च वोल्टेज में आसानी से बदला जा सकता है, इसलिए संचरण में इसका उपयोग होता है।"
+    }
+  },
+  {
+    "id": "computer_network",
+    "keywords": ["network", "computer network", "నెట్‌వర్క్", "नेटवर्क"],
+    "quiz_question": {
+      "en": "What is a computer network?",
+      "te": "కంప్యూటర్ నెట్‌వర్క్ అంటే ఏమిటి?",
+      "hi": "कंप्यूटर नेटवर्क क्या है?"
+    },
+    "answer_keywords": ["connect", "share", "data", "computers", "కనెక్ట్", "जुड़े"],
+    "explanation": {
+      "en": "A computer network is two or more computers connected so they can share data and resources like files, printers and internet access. Networks can be wired or wireless, small like a home LAN or huge like the internet. They follow rules called protocols to communicate.",
+      "te": "రెండు లేదా అంతకంటే ఎక్కువ కంప్యూటర్లు ఫైళ్ళు, ప్రింటర్లు, ఇంటర్నెట్ వంటి వనరులను పంచుకోవడానికి కనెక్ట్ చేయబడినదే కంప్యూటర్ నెట్‌వర్క్. ఇది వైర్డ్ లేదా వైర్‌లెస్ కావచ్చు, ఇంటి LAN లాంటిది లేదా ఇంటర్నెట్ లాంటి పెద్దది కావచ్చు. కమ్యూనికేట్ చేయడానికి అవి ప్రొటోకాల్స్ అనే నియమాలను అనుసరిస్తాయి.",
+      "hi": "कंप्यूटर नेटवर्क दो या अधिक कंप्यूटरों का आपस में जुड़ना है ताकि वे फ़ाइल, प्रिंटर और इंटरनेट जैसे संसाधन साझा कर सकें। यह वायर्ड या वायरलेस हो सकता है, घर का LAN जितना छोटा या इंटरनेट जितना बड़ा। संचार के लिए ये प्रोटोकॉल नामक नियमों का पालन करते हैं।"
+    }
+  },
+  {
+    "id": "osi_model",
+    "keywords": ["osi", "osi model", "layers", "ఓఎస్ఐ", "ओएसआई"],
+    "quiz_question": {
+      "en": "What is the OSI model?",
+      "te": "OSI మోడల్ అంటే ఏమిటి?",
+      "hi": "OSI मॉडल क्या है?"
+    },
+    "answer_keywords": ["seven", "layers", "network", "పొరలు", "परत"],
+    "explanation": {
+      "en": "The OSI model is a way of thinking about network communication in seven layers, from physical cables at the bottom to applications at the top. Each layer has one job, and together they move data from one computer to another. It helps engineers design and troubleshoot networks.",
+      "te": "నెట్‌వర్క్ కమ్యూనికేషన్‌ను ఏడు పొరలుగా ఆలోచించే పద్ధతే OSI మోడల్, దిగువన భౌతిక కేబుల్స్ నుండి పైన అనువర్తనాల వరకు. ప్రతి పొరకు ఒక పని ఉంటుంది; అన్నీ కలిసి ఒక కంప్యూటర్ నుండి మరొకటికి డేటాను తరలిస్తాయి. నెట్‌వర్కుల రూపకల్పన, సమస్య పరిష్కారంలో ఇది ఉపయోగపడుతుంది.",
+      "hi": "OSI मॉडल नेटवर्क संचार को सात परतों में सोचने का तरीका है, नीचे भौतिक केबल से ऊपर एप्लिकेशन तक। हर परत का एक काम होता है और मिलकर वे एक कंप्यूटर से दूसरे तक डेटा पहुँचाती हैं। यह इंजीनियरों को नेटवर्क बनाने और समस्या सुलझाने में मदद करता है।"
+    }
+  },
+  {
+    "id": "ip_address",
+    "keywords": ["ip", "ip address", "ఐపీ", "आईपी"],
+    "quiz_question": {
+      "en": "What is an IP address?",
+      "te": "IP చిరునామా అంటే ఏమిటి?",
+      "hi": "IP पता क्या है?"
+    },
+    "answer_keywords": ["identify", "address", "device", "network", "గుర్తింపు", "पहचान"],
+    "explanation": {
+      "en": "An IP address is a unique number that identifies each device on a network, like a house address for your computer. Routers use it to deliver data to the right device. IPv4 addresses look like four numbers with dots, and the newer IPv6 uses longer hexadecimal form.",
+      "te": "నెట్‌వర్క్‌లోని ప్రతి పరికరాన్ని గుర్తించే ప్రత్యేక సంఖ్యే IP చిరునామా, మీ కంప్యూటర్ ఇంటి చిరునామా లాంటిది. సరైన పరికరానికి డేటా అందించడానికి రూటర్లు దీన్ని వాడతాయి. IPv4 చిరునామాలు డాట్లతో నాలుగు సంఖ్యలుగా ఉంటాయి; కొత్త IPv6 పొడవైన హెక్సాడెసిమల్ రూపంలో ఉంటుంది.",
+      "hi": "IP पता एक अद्वितीय संख्या है जो नेटवर्क पर प्रत्येक डिवाइस की पहचान करती है, जैसे आपके कंप्यूटर का घर का पता। राउटर इसका उपयोग सही डिवाइस तक डेटा पहुँचाने में करते हैं। IPv4 पते बिंदुओं वाली चार संख्याओं जैसे दिखते हैं और नया IPv6 लंबे हेक्साडेसिमल रूप में होता है।"
+    }
+  },
+  {
+    "id": "database",
+    "keywords": ["database", "dbms", "డేటాబేస్", "डेटाबेस"],
+    "quiz_question": {
+      "en": "What is a database?",
+      "te": "డేటాబేస్ అంటే ఏమిటి?",
+      "hi": "डेटाबेस क्या है?"
+    },
+    "answer_keywords": ["store", "data", "organised", "tables", "డేటా", "डेटा"],
+    "explanation": {
+      "en": "A database is an organised collection of data stored so a computer can find and update it quickly. Most use tables with rows and columns, and you query them with a language called SQL. Banks, apps and websites all keep their records in databases.",
+      "te": "కంప్యూటర్ త్వరగా కనుగొని నవీకరించగలిగేలా నిల్వ చేసిన క్రమబద్ధ డేటా సమాహారమే డేటాబేస్. చాలావరకు వరుసలు, నిలువు వరుసలతో పట్టికలను వాడతాయి; SQL అనే భాషతో వాటిని ప్రశ్నిస్తారు. బ్యాంకులు, యాప్‌లు, వెబ్‌సైట్‌లు అన్నీ తమ రికార్డులను డేటాబేస్‌లలో ఉంచుతాయి.",
+      "hi": "डेटाबेस डेटा का संगठित संग्रह है जिसे कंप्यूटर जल्दी खोज और अपडेट कर सके। अधिकांश पंक्तियों और स्तंभों वाली तालिकाओं का उपयोग करते हैं और SQL नामक भाषा से पूछताछ होती है। बैंक, ऐप और वेबसाइटें सभी अपने रिकॉर्ड डेटाबेस में रखते हैं।"
+    }
+  },
+  {
+    "id": "algorithm",
+    "keywords": ["algorithm", "అల్గారిథమ్", "एल्गोरिथम"],
+    "quiz_question": {
+      "en": "What is an algorithm?",
+      "te": "అల్గారిథమ్ అంటే ఏమిటి?",
+      "hi": "एल्गोरिथम क्या है?"
+    },
+    "answer_keywords": ["steps", "procedure", "solve", "దశలు", "चरण"],
+    "explanation": {
+      "en": "An algorithm is a clear step-by-step procedure to solve a problem or finish a task. A recipe is an everyday example. In computing, algorithms tell the computer exactly what to do, and good ones solve the same problem faster and with less memory.",
+      "te": "ఒక సమస్యను పరిష్కరించడానికి స్పష్టమైన దశలవారీ విధానమే అల్గారిథమ్. వంట పద్ధతి దీనికి రోజువారీ ఉదాహరణ. కంప్యూటింగ్‌లో అల్గారిథమ్‌లు కంప్యూటర్‌కు ఖచ్చితంగా ఏమి చేయాలో చెబుతాయి; మంచివి అదే సమస్యను వేగంగా, తక్కువ మెమరీతో పరిష్కరిస్తాయి.",
+      "hi": "एल्गोरिथम किसी समस्या को हल करने की स्पष्ट चरण-दर-चरण प्रक्रिया है। खाना बनाने की विधि इसका रोज़ाना उदाहरण है। कंप्यूटिंग में एल्गोरिथम कंप्यूटर को बताते हैं कि क्या करना है, और अच्छे एल्गोरिथम वही समस्या तेज़ी से और कम मेमोरी में हल करते हैं।"
+    }
+  },
+  {
+    "id": "operating_system",
+    "keywords": ["operating system", "os", "ఆపరేటింగ్", "ऑपरेटिंग"],
+    "quiz_question": {
+      "en": "What is an operating system?",
+      "te": "ఆపరేటింగ్ సిస్టమ్ అంటే ఏమిటి?",
+      "hi": "ऑपरेटिंग सिस्टम क्या है?"
+    },
+    "answer_keywords": ["manage", "hardware", "software", "resources", "నిర్వహణ", "प्रबंधन"],
+    "explanation": {
+      "en": "An operating system is the main software that manages a computer's hardware and runs other programs. Windows, Linux and Android are examples. It handles memory, files, devices and users so that apps can work without knowing hardware details.",
+      "te": "కంప్యూటర్ హార్డ్‌వేర్‌ను నిర్వహించి ఇతర ప్రోగ్రామ్‌లను నడిపే ప్రధాన సాఫ్ట్‌వేర్ ఆపరేటింగ్ సిస్టమ్. Windows, Linux, Android ఉదాహరణలు. మెమరీ, ఫైళ్ళు, పరికరాలు, వినియోగదారులను ఇది నిర్వహిస్తుంది, కాబట్టి యాప్‌లు హార్డ్‌వేర్ వివరాలు తెలియకుండా పనిచేయగలవు.",
+      "hi": "ऑपरेटिंग सिस्टम वह मुख्य सॉफ़्टवेयर है जो कंप्यूटर के हार्डवेयर का प्रबंधन करता है और अन्य प्रोग्राम चलाता है। Windows, Linux और Android उदाहरण हैं। यह मेमोरी, फ़ाइलें, डिवाइस और उपयोगकर्ताओं को संभालता है ताकि ऐप हार्डवेयर की जानकारी के बिना काम कर सकें।"
+    }
+  },
+  {
+    "id": "motor",
+    "keywords": ["motor", "electric motor", "మోటారు", "मोटर"],
+    "quiz_question": {
+      "en": "How does an electric motor work?",
+      "te": "ఎలక్ట్రిక్ మోటారు ఎలా పనిచేస్తుంది?",
+      "hi": "इलेक्ट्रिक मोटर कैसे काम करती है?"
+    },
+    "answer_keywords": ["electrical", "mechanical", "magnetic", "rotate", "విద్యుత్", "विद्युत"],
+    "explanation": {
+      "en": "An electric motor converts electrical energy into mechanical rotation. Current in a coil makes a magnetic field that pushes against the field of a fixed magnet, so the shaft turns. Fans, pumps and washing machines all use motors.",
+      "te": "ఎలక్ట్రిక్ మోటారు విద్యుత్ శక్తిని యాంత్రిక భ్రమణంగా మారుస్తుంది. కాయిల్‌లో కరెంటు అయస్కాంత క్షేత్రాన్ని ఏర్పరుస్తుంది, అది స్థిర అయస్కాంత క్షేత్రానికి వ్యతిరేకంగా నెట్టడంతో షాఫ్ట్ తిరుగుతుంది. ఫ్యాన్లు, పంపులు, వాషింగ్ మెషీన్లు అన్నీ మోటార్లను వాడతాయి.",
+      "hi": "इलेक्ट्रिक मोटर विद्युत ऊर्जा को यांत्रिक घूर्णन में बदलती है। कुंडली में धारा एक चुम्बकीय क्षेत्र बनाती है जो स्थिर चुंबक के क्षेत्र से टकराकर शाफ्ट को घुमाती है। पंखे, पंप और वाशिंग मशीन सभी मोटर का उपयोग करते हैं।"
+    }
+  }
+]

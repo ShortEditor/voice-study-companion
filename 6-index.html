@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Study Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <h1>Voice Study Companion</h1>
+      <p class="tagline" id="tagline">Ask your technical doubts by voice, in your own language.</p>
+    </header>
+
+    <section class="card" aria-label="Language selection">
+      <h2 id="lang-heading">1. Choose your language</h2>
+      <div class="lang-row" role="group" aria-labelledby="lang-heading">
+        <button class="lang-btn" data-lang="en" aria-pressed="true">English</button>
+        <button class="lang-btn" data-lang="te" aria-pressed="false">తెలుగు</button>
+        <button class="lang-btn" data-lang="hi" aria-pressed="false">हिन्दी</button>
+      </div>
+      <p class="hint" id="speech-support-hint"></p>
+    </section>
+
+    <section class="card" aria-label="Ask a doubt">
+      <h2 id="ask-heading">2. Ask a doubt</h2>
+      <button id="mic-btn" class="mic-btn" type="button">
+        <span class="mic-icon" aria-hidden="true">🎙️</span>
+        <span id="mic-label">Tap and speak your doubt</span>
+      </button>
+      <p class="heard" id="heard-text" aria-live="polite"></p>
+      <div class="answer" id="answer-box" aria-live="polite"></div>
+      <div class="chips" id="topic-chips" aria-label="Example topics"></div>
+    </section>
+
+    <section class="card" aria-label="Spoken quiz">
+      <h2 id="quiz-heading">3. Spoken quiz</h2>
+      <p id="quiz-desc">Five questions out loud. Answer by voice. Instant feedback and score.</p>
+      <button id="quiz-btn" class="secondary-btn" type="button">Start quiz</button>
+      <ol id="quiz-log" class="quiz-log" aria-live="polite"></ol>
+      <p class="score" id="quiz-score"></p>
+    </section>
+
+    <footer class="foot">
+      <p>Round 2 build - Wispr x Scaler Hackathon. Voice runs fully in the browser (Web Speech API); no API keys, no serverside AI.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
